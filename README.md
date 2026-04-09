@@ -1,1 +1,3 @@
-# hello-world-vicki
+# Dr. Vicki Bealman
+
+## Faculty Chair
